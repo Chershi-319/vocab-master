@@ -1,0 +1,8 @@
+{
+  "name": "Vocabulary Master",
+  "description": "An intelligent flashcard generator. Input English text or photos, and it creates detailed study cards with meanings, phonetics, and examples. Features a clean UI with hover-to-reveal answers and history tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
